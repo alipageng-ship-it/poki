@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokal Fashion | Katalog Pakaian Aceh Timur & Langsa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --gold: #b8860b;
+            --soft-bg: #fdfdfd;
+            --white: #ffffff;
+            --accent: #e74c3c;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--soft-bg); color: var(--primary); }
+
+        /* Navbar Fashion */
+        nav {
+            background: var(--white); padding: 20px 8%; display: flex;
+            justify-content: space-between; align-items: center;
+            border-bottom: 1px solid #eee; position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; letter-spacing: 2px; }
+        .logo span { color: var(--gold); }
+
+        /* Banner */
+        .promo-banner {
+            background: var(--primary); color: white; text-align: center;
+            padding: 10px; font-size: 0.8rem; letter-spacing: 1px;
+        }
+
+        /* Hero */
+        .hero-fashion {
+            height: 40vh; background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; color: white;
+        }
+        .hero-fashion h1 { font-family: 'Playfair Display', serif; font-size: 3rem; }
+
+        /* Filter & Category */
+        .filter-section {
+            padding: 30px 8%; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;
+        }
+        .filter-chip {
+            padding: 8px 20px; border: 1px solid #ddd; border-radius: 50px;
+            cursor: pointer; transition: 0.3s; font-size: 0.9rem;
+        }
+        .filter-chip:hover, .filter-chip.active { background: var(--primary); color: white; border-color: var(--primary); }
+
+        /* Gallery Grid */
+        .container { max-width: 1200px; margin: auto; padding: 0 20px 60px; }
+        .fashion-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 30px;
+        }
+
+        /* Fashion Card */
+        .fashion-card {
+            background: white; border-radius: 0; overflow: hidden; transition: 0.4s;
+            position: relative;
+        }
+        .fashion-card:hover { transform: translateY(-5px); }
+        .img-container { width: 100%; height: 350px; overflow: hidden; position: relative; }
+        .img-container img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .fashion-card:hover img { transform: scale(1.1); }
+        
+        .badge-new { 
+            position: absolute; top: 15px; right: 15px; background: var(--accent);
+            color: white; padding: 5px 12px; font-size: 0.7rem; font-weight: 600;
+        }
+
+        .details { padding: 15px 5px; text-align: center; }
+        .details h3 { font-size: 1rem; margin-bottom: 5px; font-weight: 600; }
+        .vendor { font-size: 0.75rem; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; display: block; }
+        .price { font-weight: 700; font-size: 1.1rem; color: var(--primary); }
+
+        .btn-view {
+            margin-top: 15px; width: 100%; padding: 10px; background: var(--primary);
+            color: white; border: none; cursor: pointer; font-size: 0.8rem;
+            text-transform: uppercase; font-weight: 600; transition: 0.3s;
+        }
+        .btn-view:hover { background: #444; }
+
+        /* Footer */
+        footer { padding: 50px 8%; background: #fff; border-top: 1px solid #eee; text-align: center; }
+        .social-links i { font-size: 1.5rem; margin: 0 10px; color: var(--primary); cursor: pointer; }
+
+        @media (max-width: 600px) {
+            .fashion-grid { grid-template-columns: 1fr 1fr; gap: 15px; }
+            .hero-fashion h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="promo-banner">GRATIS ONGKIR UNTUK WILAYAH KOTA LANGSA & IDI RAYEUK</div>
+
+    <nav>
+        <div class="logo">LOKAL<span>FASHION</span></div>
+        <div class="social-links">
+            <i class="fab fa-instagram"></i>
+            <i class="fas fa-shopping-bag"></i>
+        </div>
+    </nav>
+
+    <header class="hero-fashion">
+        <h1>Gaya Lokal, Kualitas Global</h1>
+        <p>Koleksi terbaik dari butik pilihan di Aceh Timur</p>
+    </header>
+
+    <div class="filter-section">
+        <div class="filter-chip active">Semua</div>
+        <div class="filter-chip">Pria</div>
+        <div class="filter-chip">Wanita</div>
+        <div class="filter-chip">Hijab</div>
+        <div class="filter-chip">Kemeja & Batik</div>
+    </div>
+
+    <div class="container">
+        <div class="fashion-grid">
+            
+            <div class="fashion-card">
+                <div class="img-container">
+                    <span class="badge-new">NEW ARRIVAL</span>
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=400" alt="Hijab">
+                </div>
+                <div class="details">
+                    <span class="vendor">Azkia Butik - Langsa</span>
+                    <h3>Pashmina Silk Premium</h3>
+                    <p class="price">Rp 85.000</p>
+                    <button class="btn-view" onclick="window.location.href='https://wa.me/628123456789'">Tanya Stok via WA</button>
+                </div>
+            </div>
+
+            <div class="fashion-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?q=80&w=400" alt="Kaos Distro">
+                </div>
+                <div class="details">
+                    <span class="vendor">Idi Apparel Co.</span>
+                    <h3>Kaos Distro "Aceh Timur"</h3>
+                    <p class="price">Rp 120.000</p>
+                    <button class="btn-view" onclick="window.location.href='https://wa.me/628123456789'">Tanya Stok via WA</button>
+                </div>
+            </div>
+
+            <div class="fashion-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1598411037848-9cda9ee7c30f?q=80&w=400" alt="Kemeja">
+                </div>
+                <div class="details">
+                    <span class="vendor">Modiste Peureulak</span>
+                    <h3>Kemeja Linen Casual</h3>
+                    <p class="price">Rp 175.000</p>
+                    <button class="btn-view" onclick="window.location.href='https://wa.me/628123456789'">Tanya Stok via WA</button>
+                </div>
+            </div>
+
+            <div class="fashion-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=400" alt="Gamis">
+                </div>
+                <div class="details">
+                    <span class="vendor">Rumah Jahit Langsa</span>
+                    <h3>Gamis Syar'i Modern</h3>
+                    <p class="price">Rp 350.000</p>
+                    <button class="btn-view" onclick="window.location.href='https://wa.me/628123456789'">Tanya Stok via WA</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>Lokal Pedia Fashion</strong></p>
+        <p style="font-size: 0.8rem; color: #888; margin-top: 10px;">Menghubungkan UMKM Fashion Aceh Timur & Langsa ke seluruh Indonesia.</p>
+    </footer>
+
+</body>
+</html>
